@@ -8,4 +8,4 @@ https://openclipart.org/detail/98815/tv-testscreen
 
 # License
 
-Pulic Domain
+Public Domain
